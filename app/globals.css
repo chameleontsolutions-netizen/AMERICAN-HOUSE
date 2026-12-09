@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@layer base {
+  :root {
+    --ah-white: #ffffff;
+    --ah-porcelain: #f4f7ff;
+    --ah-ice: #eef3ff;
+    --ah-royal: #0052ff;
+    --ah-royal-deep: #0038cc;
+    --ah-navy: #0b2265;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #eef3ff;
+    color: #0b2265;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: var(--font-cairo), var(--font-jakarta), sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-arabic-calligraphy {
+  font-family: var(--font-aref), var(--font-cairo), serif;
+}
+
+.font-arabic-ui {
+  font-family: var(--font-cairo), sans-serif;
+}
+
+.font-brand-en {
+  font-family: var(--font-jakarta), sans-serif;
+}
+
+/* Hide scrollbars cleanly inside native-app mobile viewport */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes ahWaveDrift {
+  0%,
+  100% {
+    transform: translate3d(0px, 0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate3d(-10px, 4px, 0px) scale(1.02);
+  }
+}
+
+@keyframes ahWaveDriftReverse {
+  0%,
+  100% {
+    transform: translate3d(0px, 0px, 0px) scale(1.01);
+  }
+  50% {
+    transform: translate3d(12px, -3px, 0px) scale(1.03);
+  }
+}
+
+@keyframes ahShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-wave-drift {
+  animation: ahWaveDrift 9s ease-in-out infinite;
+}
+
+.animate-wave-drift-reverse {
+  animation: ahWaveDriftReverse 12s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  animation: ahShimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave-drift,
+  .animate-wave-drift-reverse,
+  .animate-shimmer {
+    animation: none;
+  }
+}
