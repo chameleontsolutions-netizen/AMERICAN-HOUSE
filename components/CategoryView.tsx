@@ -100,7 +100,7 @@ export function CategoryView({
       className="min-h-full bg-[#F8FAFF] flex flex-col"
     >
       {/* Sticky Glass Header */}
-      <header className="sticky top-0 z-30 bg-white/88 backdrop-blur-xl border-b border-[#0B2265]/8 px-4 pt-3 pb-2.5">
+      <header className="sticky top-0 z-30 bg-white/88 backdrop-blur-xl border-b border-[#0B2265]/8 px-5 pt-4 pb-2.5">
         <div
           dir="rtl"
           className={`flex items-center justify-between gap-3 ${

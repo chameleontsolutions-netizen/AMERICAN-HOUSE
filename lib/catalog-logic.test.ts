@@ -148,21 +148,22 @@ test('formatPriceEGP formats tabular numbers with currency suffix', () => {
 
 test('buildWhatsAppOrderUrl handles showcase mattresses without price and beddings with price', () => {
   const showcaseUrl = buildWhatsAppOrderUrl({
-    whatsappNumber: '201278893327',
+    whatsappNumber: '201202877047',
     productNameAr: 'مرتبة أمريكان هاوس موكا 27',
   });
-  assert.match(showcaseUrl, /^https:\/\/wa\.me\/201278893327\?text=/);
+  assert.match(showcaseUrl, /^https:\/\/wa\.me\/201202877047\?text=/);
   const decodedShowcase = decodeURIComponent(showcaseUrl.split('text=')[1]);
   assert.match(decodedShowcase, /مرتبة أمريكان هاوس موكا 27/);
   assert.doesNotMatch(decodedShowcase, /السعر الموضح/);
 
   const beddingUrl = buildWhatsAppOrderUrl({
-    whatsappNumber: '+20 127 889 3327',
+    whatsappNumber: '+20 12 02877047',
     productNameAr: 'لحاف فندقي',
     sizeDimensions: '240 × 260 سم',
     colorNameAr: 'أبيض فندقي',
     price: 3250,
   });
+  assert.match(beddingUrl, /^https:\/\/wa\.me\/201202877047\?text=/);
   const decodedBedding = decodeURIComponent(beddingUrl.split('text=')[1]);
   assert.match(decodedBedding, /3,250 ج\.م/);
 });

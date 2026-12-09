@@ -56,7 +56,7 @@ export function LuxuryLinkApp() {
   };
 
   return (
-    <div className="relative min-h-[100dvh] w-full flex items-center justify-center md:py-6 md:px-4 overflow-hidden bg-[#EEF3FF]">
+    <div className="relative min-h-[100dvh] w-full flex items-center justify-center md:py-5 md:px-4 overflow-hidden bg-[#EEF3FF]">
       {/* Subtle Desktop Ambient Royal-Blue & Snow-White Backdrop */}
       <div
         aria-hidden="true"
@@ -81,7 +81,7 @@ export function LuxuryLinkApp() {
       {/* Sleek Mobile Viewport Frame */}
       <main
         ref={scrollContainerRef}
-        className="relative z-10 w-full h-[100dvh] md:max-w-[430px] md:h-[min(890px,93dvh)] bg-white md:rounded-[42px] md:ring-1 md:ring-white/90 md:shadow-[0_32px_90px_-24px_rgba(11,34,101,0.24)] overflow-y-auto overflow-x-hidden no-scrollbar"
+        className="relative z-10 w-full h-[100dvh] md:max-w-[430px] md:h-[min(860px,92dvh)] bg-white md:rounded-[36px] md:ring-1 md:ring-[#0B2265]/8 md:shadow-[0_28px_80px_-20px_rgba(11,34,101,0.22)] overflow-y-auto overflow-x-hidden no-scrollbar"
       >
         <AnimatePresence mode="wait">
           {activeCategory ? (

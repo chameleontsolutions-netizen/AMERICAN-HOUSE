@@ -1,8 +1,53 @@
+import brandLogoWavePng from '@/src/assets/brand/logo-wave.png';
 import categoryComfortersImg from '@/src/assets/images/category_comforters_studio_1796817522399.jpg';
 import categoryMattressImg from '@/src/assets/images/category_mattress_studio_1796817521006.jpg';
 import categoryProtectorsImg from '@/src/assets/images/category_protectors_studio_1796817521680.jpg';
 import heroLuxuryBedImg from '@/src/assets/images/hero_luxury_bed_1796817520974.jpg';
 import productMattressMemoryImg from '@/src/assets/images/product_mattress_memory_studio_1796817522698.jpg';
+
+// Static imports for all 18 3D exploded-layer diagrams (bundled into .next/static/media for production)
+import ahDm17Diagram from '@/src/assets/diagrams/ah-dmattress-17.jpg';
+import ahDm20Diagram from '@/src/assets/diagrams/ah-dmattress-20.jpg';
+import ahDm25Diagram from '@/src/assets/diagrams/ah-dmattress-25.jpg';
+import ahMemory27Diagram from '@/src/assets/diagrams/ah-memory-27.jpg';
+import ahMemory32Diagram from '@/src/assets/diagrams/ah-memory-32.jpg';
+import ahMocha27Diagram from '@/src/assets/diagrams/ah-mocha-27.jpg';
+import ahPillowtop37Diagram from '@/src/assets/diagrams/ah-pillowtop-37.jpg';
+import ahPocket27Diagram from '@/src/assets/diagrams/ah-pocket-27.jpg';
+import ahPocket30Diagram from '@/src/assets/diagrams/ah-pocket-30.jpg';
+import ahRogy30Diagram from '@/src/assets/diagrams/ah-rogy-30.jpg';
+import wbDm17Diagram from '@/src/assets/diagrams/wb-dmattress-17.jpg';
+import wbDm20Diagram from '@/src/assets/diagrams/wb-dmattress-20.jpg';
+import wbDm25Diagram from '@/src/assets/diagrams/wb-dmattress-25.jpg';
+import wbJody30Diagram from '@/src/assets/diagrams/wb-jody-30.jpg';
+import wbLuka25Diagram from '@/src/assets/diagrams/wb-luka-25.jpg';
+import wbMemory32Diagram from '@/src/assets/diagrams/wb-memory-32.jpg';
+import wbPillowtop28Diagram from '@/src/assets/diagrams/wb-pillowtop-28.jpg';
+import wbPillowtop37Diagram from '@/src/assets/diagrams/wb-pillowtop-37.jpg';
+
+// Static imports for authentic americanhouse.life product photography
+import ahDm17Photo from '@/src/assets/americanhouse/ah-dmattress-17.jpg';
+import ahDm20Photo from '@/src/assets/americanhouse/ah-dmattress-20.jpg';
+import ahDm25Photo from '@/src/assets/americanhouse/ah-dmattress-25.jpg';
+import ahMemory27Photo from '@/src/assets/americanhouse/ah-memory-27.jpg';
+import ahMemory32Photo from '@/src/assets/americanhouse/ah-memory-32.jpg';
+import ahMocha27Photo from '@/src/assets/americanhouse/ah-mocha-27.jpg';
+import ahPillowtop37Photo from '@/src/assets/americanhouse/ah-pillowtop-37.jpg';
+import ahPocket27Photo from '@/src/assets/americanhouse/ah-pocket-27.jpg';
+import ahPocket30Photo from '@/src/assets/americanhouse/ah-pocket-30.jpg';
+import ahRogy30Photo from '@/src/assets/americanhouse/ah-rogy-30.jpg';
+import pilAhMemoryPhoto from '@/src/assets/americanhouse/pil-ah-memory.jpg';
+import pilAhRollPhoto from '@/src/assets/americanhouse/pil-ah-roll.jpg';
+import pilAhSupersoftPhoto from '@/src/assets/americanhouse/pil-ah-supersoft.jpg';
+import protAhPhoto from '@/src/assets/americanhouse/prot-ah.jpg';
+import wbDm17Photo from '@/src/assets/americanhouse/wb-dmattress-17.jpg';
+import wbDm20Photo from '@/src/assets/americanhouse/wb-dmattress-20.jpg';
+import wbDm25Photo from '@/src/assets/americanhouse/wb-dmattress-25.jpg';
+import wbJody30Photo from '@/src/assets/americanhouse/wb-jody-30.jpg';
+import wbLuka25Photo from '@/src/assets/americanhouse/wb-luka-25.jpg';
+import wbMemory32Photo from '@/src/assets/americanhouse/wb-memory-32.jpg';
+import wbPillowtop28Photo from '@/src/assets/americanhouse/wb-pillowtop-28.jpg';
+import wbPillowtop37Photo from '@/src/assets/americanhouse/wb-pillowtop-37.jpg';
 
 import type {
   CategoryMeta,
@@ -14,7 +59,9 @@ import type {
 
 export const BRAND_ASSETS = {
   heroBed: heroLuxuryBedImg,
-  logoPngPath: '/assets/aistudio/bAOS_0rwZ82c4JBuzyykL__86def6e4.png',
+  logoPngPath: brandLogoWavePng.src,
+  compareLeftDiagram: ahPillowtop37Diagram,
+  compareRightDiagram: wbMemory32Diagram,
 };
 
 export const BRAND_CONFIG = {
@@ -23,7 +70,7 @@ export const BRAND_CONFIG = {
   taglineLine2Ar: 'هي الأهم',
   taglineFullAr: 'لأن راحتك هي الأهم',
   whatsappCtaLabelAr: 'تواصل عبر الواتساب',
-  whatsappNumber: '201278893327',
+  whatsappNumber: '201202877047',
   secondaryPhone: '01202877047',
   officialWebsite: 'https://americanhouse.life',
 };
@@ -32,7 +79,7 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     id: 'facebook',
     label: 'Facebook — AMERICAN HOUSE',
-    href: 'https://www.facebook.com',
+    href: 'https://www.facebook.com/Retagtanan/',
   },
   {
     id: 'instagram',
@@ -122,13 +169,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · PILLOW TOP (37)',
     taglineAr: 'طبقتان بيلوتوب منفصلتان تمنحك احتضاناً فندقياً من فئة الخمس نجوم',
     filterTags: ['american-house', 'pillow-top', 'bonnell'],
-    image: '/assets/americanhouse/ah-pillowtop-37.jpg',
+    image: ahPillowtop37Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/ah-pillowtop-37.jpg',
-    gallery: [
-      '/assets/diagrams/ah-pillowtop-37.jpg',
-      '/assets/americanhouse/ah-pillowtop-37.jpg',
-    ],
+    explodedDiagramImage: ahPillowtop37Diagram,
+    gallery: [ahPillowtop37Diagram, ahPillowtop37Photo],
     officialUrl: 'https://americanhouse.life/product/31/view',
     heightCm: 37,
     firmnessAr: 'فندقية ناعمة متوازنة',
@@ -216,13 +260,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · POCKET (30)',
     taglineAr: 'سوست جيبية منفصلة مغلفة تعزل الحركة تماماً لنوم هادئ غير متقطع',
     filterTags: ['american-house', 'pocket'],
-    image: '/assets/americanhouse/ah-pocket-30.jpg',
+    image: ahPocket30Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/ah-pocket-30.jpg',
-    gallery: [
-      '/assets/diagrams/ah-pocket-30.jpg',
-      '/assets/americanhouse/ah-pocket-30.jpg',
-    ],
+    explodedDiagramImage: ahPocket30Diagram,
+    gallery: [ahPocket30Diagram, ahPocket30Photo],
     officialUrl: 'https://americanhouse.life/product/33/view',
     heightCm: 30,
     firmnessAr: 'متوسطة مرنة',
@@ -303,13 +344,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · POCKET (27)',
     taglineAr: 'استقلالية حركة كاملة بارتفاع 27 سم مثالي لغرف النوم العصرية',
     filterTags: ['american-house', 'pocket'],
-    image: '/assets/americanhouse/ah-pocket-27.jpg',
+    image: ahPocket27Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/ah-pocket-27.jpg',
-    gallery: [
-      '/assets/diagrams/ah-pocket-27.jpg',
-      '/assets/americanhouse/ah-pocket-27.jpg',
-    ],
+    explodedDiagramImage: ahPocket27Diagram,
+    gallery: [ahPocket27Diagram, ahPocket27Photo],
     officialUrl: 'https://americanhouse.life/product/32/view',
     heightCm: 27,
     firmnessAr: 'متوسطة مرنة',
@@ -382,13 +420,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · MEMORY (32)',
     taglineAr: 'ميموري فوم عالي الكثافة يتشكل مع منحنيات الجسم لتخفيف الضغط',
     filterTags: ['american-house', 'memory', 'bonnell'],
-    image: '/assets/americanhouse/ah-memory-32.jpg',
+    image: ahMemory32Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/ah-memory-32.jpg',
-    gallery: [
-      '/assets/diagrams/ah-memory-32.jpg',
-      '/assets/americanhouse/ah-memory-32.jpg',
-    ],
+    explodedDiagramImage: ahMemory32Diagram,
+    gallery: [ahMemory32Diagram, ahMemory32Photo],
     officialUrl: 'https://americanhouse.life/product/35/view',
     heightCm: 32,
     firmnessAr: 'احتضان طبي متوسط',
@@ -462,13 +497,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · MEMORY (27)',
     taglineAr: 'تجمع بين استجابة الميموري فوم الزرقاء ودعم الإسفنج الطبي المضغوط',
     filterTags: ['american-house', 'memory', 'bonnell'],
-    image: '/assets/americanhouse/ah-memory-27.jpg',
+    image: ahMemory27Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/ah-memory-27.jpg',
-    gallery: [
-      '/assets/diagrams/ah-memory-27.jpg',
-      '/assets/americanhouse/ah-memory-27.jpg',
-    ],
+    explodedDiagramImage: ahMemory27Diagram,
+    gallery: [ahMemory27Diagram, ahMemory27Photo],
     officialUrl: 'https://americanhouse.life/product/34/view',
     heightCm: 27,
     firmnessAr: 'احتضان طبي متوسط',
@@ -534,13 +566,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · ROGY (30)',
     taglineAr: 'تجمع بين قوة الريبوند الطبي المضغوط ودعم السوست المعالجة 2.4 مم',
     filterTags: ['american-house', 'bonnell'],
-    image: '/assets/americanhouse/ah-rogy-30.jpg',
+    image: ahRogy30Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/ah-rogy-30.jpg',
-    gallery: [
-      '/assets/diagrams/ah-rogy-30.jpg',
-      '/assets/americanhouse/ah-rogy-30.jpg',
-    ],
+    explodedDiagramImage: ahRogy30Diagram,
+    gallery: [ahRogy30Diagram, ahRogy30Photo],
     officialUrl: 'https://americanhouse.life/product/4/view',
     heightCm: 30,
     firmnessAr: 'متوسطة تميل للثبات',
@@ -606,13 +635,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · MOCHA (27)',
     taglineAr: 'توازن مثالي بين الدعم الفندقي والمرونة اليومية بوجهين صيفي وشتوي',
     filterTags: ['american-house', 'bonnell'],
-    image: '/assets/americanhouse/ah-mocha-27.jpg',
+    image: ahMocha27Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/ah-mocha-27.jpg',
-    gallery: [
-      '/assets/diagrams/ah-mocha-27.jpg',
-      '/assets/americanhouse/ah-mocha-27.jpg',
-    ],
+    explodedDiagramImage: ahMocha27Diagram,
+    gallery: [ahMocha27Diagram, ahMocha27Photo],
     officialUrl: 'https://americanhouse.life/product/5/view',
     heightCm: 27,
     firmnessAr: 'متوسطة الصلابة',
@@ -671,13 +697,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · D.MATTRESS (25)',
     taglineAr: 'مرتبة طبية فائقة الاستقامة بدون سوست مع قلب جل طبيعي مهوّى',
     filterTags: ['american-house', 'medical'],
-    image: '/assets/americanhouse/ah-dmattress-25.jpg',
+    image: ahDm25Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/ah-dmattress-25.jpg',
-    gallery: [
-      '/assets/diagrams/ah-dmattress-25.jpg',
-      '/assets/americanhouse/ah-dmattress-25.jpg',
-    ],
+    explodedDiagramImage: ahDm25Diagram,
+    gallery: [ahDm25Diagram, ahDm25Photo],
     officialUrl: 'https://americanhouse.life/product/8/view',
     heightCm: 25,
     firmnessAr: 'طبية صلبة متوازنة',
@@ -743,13 +766,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · D.MATTRESS (20)',
     taglineAr: 'مرتبة طبية متوسطة الارتفاع بقلب من الإسفنج الطبي المضغوط',
     filterTags: ['american-house', 'medical'],
-    image: '/assets/americanhouse/ah-dmattress-20.jpg',
+    image: ahDm20Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/ah-dmattress-20.jpg',
-    gallery: [
-      '/assets/diagrams/ah-dmattress-20.jpg',
-      '/assets/americanhouse/ah-dmattress-20.jpg',
-    ],
+    explodedDiagramImage: ahDm20Diagram,
+    gallery: [ahDm20Diagram, ahDm20Photo],
     officialUrl: 'https://americanhouse.life/product/7/view',
     heightCm: 20,
     firmnessAr: 'طبية متماسكة',
@@ -807,13 +827,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · D.MATTRESS (17)',
     taglineAr: 'ارتفاع عملي 17 سم بدعم طبي مضغوط مثالي للأسِرّة ذات الأدوار والضيوف',
     filterTags: ['american-house', 'medical'],
-    image: '/assets/americanhouse/ah-dmattress-17.jpg',
+    image: ahDm17Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/ah-dmattress-17.jpg',
-    gallery: [
-      '/assets/diagrams/ah-dmattress-17.jpg',
-      '/assets/americanhouse/ah-dmattress-17.jpg',
-    ],
+    explodedDiagramImage: ahDm17Diagram,
+    gallery: [ahDm17Diagram, ahDm17Photo],
     officialUrl: 'https://americanhouse.life/product/36/view',
     heightCm: 17,
     firmnessAr: 'طبية صلبة',
@@ -873,13 +890,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · PILLOW TOP (37)',
     taglineAr: 'أفخم إصدارات وايت بير بطبقتين بيلوتوب منفصلتين وارتفاع فندقي 37 سم',
     filterTags: ['white-bear', 'pillow-top', 'bonnell'],
-    image: '/assets/americanhouse/wb-pillowtop-37.jpg',
+    image: wbPillowtop37Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/wb-pillowtop-37.jpg',
-    gallery: [
-      '/assets/diagrams/wb-pillowtop-37.jpg',
-      '/assets/americanhouse/wb-pillowtop-37.jpg',
-    ],
+    explodedDiagramImage: wbPillowtop37Diagram,
+    gallery: [wbPillowtop37Diagram, wbPillowtop37Photo],
     officialUrl: 'https://americanhouse.life/product/37/view',
     heightCm: 37,
     firmnessAr: 'فندقية ناعمة متوازنة',
@@ -952,13 +966,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · PILLOW TOP (28)',
     taglineAr: 'تصميم بيلوتوب أنيق بجوانب ناعمة مبطنة وسوست بونيل 108/م²',
     filterTags: ['white-bear', 'pillow-top', 'bonnell'],
-    image: '/assets/americanhouse/wb-pillowtop-28.jpg',
+    image: wbPillowtop28Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/wb-pillowtop-28.jpg',
-    gallery: [
-      '/assets/diagrams/wb-pillowtop-28.jpg',
-      '/assets/americanhouse/wb-pillowtop-28.jpg',
-    ],
+    explodedDiagramImage: wbPillowtop28Diagram,
+    gallery: [wbPillowtop28Diagram, wbPillowtop28Photo],
     officialUrl: 'https://americanhouse.life/product/13/view',
     heightCm: 28,
     firmnessAr: 'متوسطة ناعمة',
@@ -1024,13 +1035,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · JODY (30)',
     taglineAr: 'ارتفاع 30 سم بدعم فندقي كلاسيكي مع قطن طبيعي 100% للوجه الصيفي',
     filterTags: ['white-bear', 'bonnell'],
-    image: '/assets/americanhouse/wb-jody-30.jpg',
+    image: wbJody30Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/wb-jody-30.jpg',
-    gallery: [
-      '/assets/diagrams/wb-jody-30.jpg',
-      '/assets/americanhouse/wb-jody-30.jpg',
-    ],
+    explodedDiagramImage: wbJody30Diagram,
+    gallery: [wbJody30Diagram, wbJody30Photo],
     officialUrl: 'https://americanhouse.life/product/12/view',
     heightCm: 30,
     firmnessAr: 'متوسطة الصلابة',
@@ -1089,13 +1097,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · LUKA (25)',
     taglineAr: 'المرتبة العملية الأكثر مبيعاً بارتفاع 25 سم وتصميم بوجهين صيفي وشتوي',
     filterTags: ['white-bear', 'bonnell'],
-    image: '/assets/americanhouse/wb-luka-25.jpg',
+    image: wbLuka25Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/wb-luka-25.jpg',
-    gallery: [
-      '/assets/diagrams/wb-luka-25.jpg',
-      '/assets/americanhouse/wb-luka-25.jpg',
-    ],
+    explodedDiagramImage: wbLuka25Diagram,
+    gallery: [wbLuka25Diagram, wbLuka25Photo],
     officialUrl: 'https://americanhouse.life/product/9/view',
     heightCm: 25,
     firmnessAr: 'متوسطة عملية',
@@ -1154,13 +1159,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · MEMORY (32)',
     taglineAr: 'لوحان من فوم الذاكرة المستورد مع دعم سوست 2.4 مم لراحة طبية عميقة',
     filterTags: ['white-bear', 'memory', 'bonnell'],
-    image: '/assets/americanhouse/wb-memory-32.jpg',
+    image: wbMemory32Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/wb-memory-32.jpg',
-    gallery: [
-      '/assets/diagrams/wb-memory-32.jpg',
-      '/assets/americanhouse/wb-memory-32.jpg',
-    ],
+    explodedDiagramImage: wbMemory32Diagram,
+    gallery: [wbMemory32Diagram, wbMemory32Photo],
     officialUrl: 'https://americanhouse.life/product/41/view',
     heightCm: 32,
     firmnessAr: 'احتضان طبي متوسط',
@@ -1226,13 +1228,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · D.MATTRESS (25)',
     taglineAr: 'مرتبة طبية مضغوطة من وايت بير بقلب ريبوند عالي الكثافة و4 مقابض',
     filterTags: ['white-bear', 'medical'],
-    image: '/assets/americanhouse/wb-dmattress-25.jpg',
+    image: wbDm25Photo,
     imageFit: 'cover',
-    explodedDiagramImage: '/assets/diagrams/wb-dmattress-25.jpg',
-    gallery: [
-      '/assets/diagrams/wb-dmattress-25.jpg',
-      '/assets/americanhouse/wb-dmattress-25.jpg',
-    ],
+    explodedDiagramImage: wbDm25Diagram,
+    gallery: [wbDm25Diagram, wbDm25Photo],
     officialUrl: 'https://americanhouse.life/product/16/view',
     heightCm: 25,
     firmnessAr: 'طبية صلبة متوازنة',
@@ -1298,13 +1297,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · D.MATTRESS (20)',
     taglineAr: '8 طبقات طبية متناسقة مع ألياف فائقة النعومة وقلب فوم مضغوط',
     filterTags: ['white-bear', 'medical'],
-    image: '/assets/americanhouse/wb-dmattress-20.jpg',
+    image: wbDm20Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/wb-dmattress-20.jpg',
-    gallery: [
-      '/assets/diagrams/wb-dmattress-20.jpg',
-      '/assets/americanhouse/wb-dmattress-20.jpg',
-    ],
+    explodedDiagramImage: wbDm20Diagram,
+    gallery: [wbDm20Diagram, wbDm20Photo],
     officialUrl: 'https://americanhouse.life/product/15/view',
     heightCm: 20,
     firmnessAr: 'طبية متوازنة',
@@ -1370,13 +1366,10 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'WHITE BEAR · D.MATTRESS (17)',
     taglineAr: 'مرتبة طبية مدمجة بقلب ريبوند مضغوط ووجهين صيفي وشتوي بارتفاع 17 سم',
     filterTags: ['white-bear', 'medical'],
-    image: '/assets/americanhouse/wb-dmattress-17.jpg',
+    image: wbDm17Photo,
     imageFit: 'contain',
-    explodedDiagramImage: '/assets/diagrams/wb-dmattress-17.jpg',
-    gallery: [
-      '/assets/diagrams/wb-dmattress-17.jpg',
-      '/assets/americanhouse/wb-dmattress-17.jpg',
-    ],
+    explodedDiagramImage: wbDm17Diagram,
+    gallery: [wbDm17Diagram, wbDm17Photo],
     officialUrl: 'https://americanhouse.life/product/6/view',
     heightCm: 17,
     firmnessAr: 'طبية صلبة',
@@ -1438,7 +1431,7 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · MATTRESS PROTECTOR',
     taglineAr: 'حماية متكاملة للمرتبة من البقع والسوائل بمقاسات تبدأ من 100 حتى 200 سم',
     filterTags: ['protectors'],
-    image: '/assets/americanhouse/prot-ah.jpg',
+    image: protAhPhoto,
     imageFit: 'cover',
     officialUrl: 'https://americanhouse.life/product/25/view',
     microBadgeAr: 'عازل ومبطن',
@@ -1464,7 +1457,7 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · MEMORY FOAM PILLOW',
     taglineAr: 'توصية الأطباء لدعم الرقبة والعمود الفقري وتخفيف آلام الفقرات أثناء النوم',
     filterTags: ['pillows'],
-    image: '/assets/americanhouse/pil-ah-memory.jpg',
+    image: pilAhMemoryPhoto,
     imageFit: 'contain',
     officialUrl: 'https://americanhouse.life/product/20/view',
     loftOrPositionAr: 'طبية للرقبة',
@@ -1488,7 +1481,7 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · SUPER SOFT PILLOW',
     taglineAr: 'كيس مايكروفايبر النصراوي الفاخر مبطن بفايبر 100 لنعومة فندقية خفيفة',
     filterTags: ['pillows'],
-    image: '/assets/americanhouse/pil-ah-supersoft.jpg',
+    image: pilAhSupersoftPhoto,
     imageFit: 'contain',
     officialUrl: 'https://americanhouse.life/product/19/view',
     loftOrPositionAr: 'فايبر سوبر سوفت',
@@ -1513,7 +1506,7 @@ export const PRODUCTS: ProductItem[] = [
     englishCode: 'AMERICAN HOUSE · FIBER ROLL PILLOW',
     taglineAr: 'حشو فايبر رول يحافظ على انتفاخ المخدة وشكلها المرن لفترة طويلة',
     filterTags: ['pillows'],
-    image: '/assets/americanhouse/pil-ah-roll.jpg',
+    image: pilAhRollPhoto,
     imageFit: 'cover',
     officialUrl: 'https://americanhouse.life/product/17/view',
     loftOrPositionAr: 'فايبر رول مرن',

@@ -23,7 +23,7 @@ export function HeroSection({
   return (
     <section
       aria-label="AMERICAN HOUSE — الصفحة الرئيسية"
-      className="relative w-full h-[100dvh] md:h-[min(890px,93dvh)] min-h-[680px] overflow-hidden bg-white flex flex-col justify-between shrink-0"
+      className="relative w-full h-[100dvh] md:h-[min(860px,92dvh)] min-h-[560px] overflow-hidden bg-white flex flex-col justify-between shrink-0"
     >
       {/* Background luxury bedroom photography with gentle scroll-linked parallax */}
       <motion.div
